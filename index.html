@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac Labs AI · Research lab of Mackenzie O'Brien</title>
+<meta name="description" content="Mac Labs AI is the research lab of Mackenzie O'Brien. Interpretability, unlearning, epistemics, and JEPA-style world models, plus tools that make documentation answerable.">
+<meta name="theme-color" content="#1a0b45">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://mac-labs-ai.github.io/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mac Labs AI">
+<meta property="og:description" content="Research lab of Mackenzie O'Brien. Interpretability, unlearning, epistemics, and JEPA-style world models, plus tools that make documentation answerable.">
+<meta property="og:url" content="https://mac-labs-ai.github.io/">
+<meta property="og:image" content="https://mac-labs-ai.github.io/assets/img/og-banner.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Mac Labs AI chrome orbit logo on a violet grid">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/exo2-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Mac Labs AI home">
+      <img src="assets/img/beaker-orb-mark.svg" width="40" height="40" alt="">
+      <span>Mac Labs <b>AI</b></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#people">People</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="https://mso-docs.github.io/mac-portfolio/">Portfolio <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">Research + dev tooling</p>
+        <h1>Research and tools for <span class="grad">answerable AI.</span></h1>
+        <p class="lead">Mac Labs AI is the research lab of Mackenzie O'Brien. We study how language models represent, suppress, and act on knowledge, and we build tools that make documentation answerable.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#research">Read the research</a>
+          <a class="btn btn-ghost" href="https://mso-docs.github.io/mac-portfolio/hackathons/">See all 19 hackathon projects</a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="halo"></div>
+        <img src="assets/img/chrome-orbit-mark.svg" width="460" height="460" alt="">
+        <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
+      </div>
+    </div>
+    <div class="wrap">
+      <ul class="topics" aria-label="Research areas">
+        <li>Interpretability</li><li>Unlearning</li><li>Epistemics</li><li>JEPA-style world models</li><li>Documentation tools</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="research" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Research</p>
+        <h2 id="research-h">What models know, and what they do with it</h2>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <p class="tag">Lexsi AI Safety and Alignment Hackathon · Track 2b</p>
+          <h3>Unlearning vs. Hiding</h3>
+          <p>An audit of Representation Misdirection for Unlearning (RMU) on Tiny Aya (3.35B). RMU suppresses the injected facts at the output, but this audit does not claim erasure.</p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/Lexsi-Unlearning/">Site</a></li>
+            <li><a href="https://mso-docs.github.io/Lexsi-Unlearning/downloads/Lexsi-Unlearning-paper.pdf">Paper</a></li>
+            <li><a href="https://github.com/mso-docs/Lexsi-Unlearning">Code</a></li>
+            <li><a href="https://youtu.be/BuCfLNA-gfc">Video</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">AI x Epistemics Research Sprint · Independent entry</p>
+          <h3>A Linear Answerability Signal That the Model Does Not Act On</h3>
+          <p>A linear probe finds a signal for answerability in Phi-3.5-mini's hidden states that the model's output does not follow.</p>
+          <p class="stat"><strong>0.906</strong> <span>probe AUROC at layer 18 on SQuAD 2.0 (95% confidence interval 0.867 to 0.948)</span></p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/Apart-Epistemics/">Site</a></li>
+            <li><a href="https://mso-docs.github.io/Apart-Epistemics/downloads/Apart-Epistemics-paper.pdf">Paper</a></li>
+            <li><a href="https://github.com/mso-docs/Apart-Epistemics">Code</a></li>
+            <li><a href="https://youtu.be/og3AKyBByQw">Video</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">Research participant · SPAR Fall 2026</p>
+          <h3>Moral Shadowbanning</h3>
+          <p>Do conversational models become less helpful, honest, or harmless toward users they judge to have poor moral character?</p>
+          <p class="note">Paper and code are forthcoming.</p>
+          <ul class="links">
+            <li><a href="https://sparai.org/projects/f26/reckqc5o81AtSxOFU/">SPAR project</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">Research collaboration · In progress</p>
+          <h3>JEPA-style world models</h3>
+          <p>Joint Embedding Predictive Architecture (JEPA) world models for time-series event forecasting, including how event-probability forecasts should be calibrated when event rates change.</p>
+          <ul class="links">
+            <li><a href="https://arxiv.org/abs/2610.12738">Builds on KITE</a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Tools</p>
+        <h2 id="tools-h">Open tools for documentation and review</h2>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <p class="tag">openSUSE Hack Week 26</p>
+          <h3>hidden-char-scan</h3>
+          <p>A Python detector for hidden format characters, bidirectional controls, and lookalike letters already present in a file. It reports them as <code>U+XXXX</code> code points and never rewrites files.</p>
+          <ul class="links">
+            <li><a href="https://mac-labs-ai.github.io/hidden-char-scan/">Project page</a></li>
+            <li><a href="https://huggingface.co/spaces/mackenzietechdocs/hidden-char-scan">Space</a></li>
+            <li><a href="https://github.com/Mac-Labs-AI/hidden-char-scan">Code</a></li>
+            <li><a href="https://hackweek.opensuse.org/26/projects/hidden-char-scan">Hack Week</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">MCP server + Gradio app</p>
+          <h3>DocsNavigator MCP</h3>
+          <p>A Model Context Protocol (MCP) server with a Gradio app that answers questions over documentation files, using full-text search, a language model, and optical character recognition (OCR) for scanned PDFs and images.</p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/Docs-Navigator/">Project page</a></li>
+            <li><a href="https://huggingface.co/spaces/mackenzietechdocs/DocsNavigatorMCP">Space</a></li>
+            <li><a href="https://github.com/mso-docs/Docs-Navigator">Code</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">SUSE Hack Week 25</p>
+          <h3>Docs Navigator MCP: SUSE Edition</h3>
+          <p>Searches SUSE, Rancher, K3s, and RKE2 documentation with local open-source models and answers questions about them. An independent project, not an official SUSE product.</p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/Docs-Navigator-MCP-SUSE-Edition/">Project page</a></li>
+            <li><a href="https://huggingface.co/spaces/mackenzietechdocs/DocsNavigatorMCP-SUSE">Space</a></li>
+            <li><a href="https://github.com/mso-docs/Docs-Navigator-MCP-SUSE-Edition">Code</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <p class="tag">Hugging Face MCP 1st Birthday · with Ruben Arevalo</p>
+          <h3>HealixPath</h3>
+          <p>An MCP health assistant that runs on free open models.</p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/HealixPath/">Project page</a></li>
+            <li><a href="https://huggingface.co/spaces/mackenzietechdocs/HealixPath">Space</a></li>
+            <li><a href="https://github.com/mso-docs/HealixPath">Code</a></li>
+          </ul>
+        </article>
+      </div>
+      <p class="aside">We also keep internal tooling for our own research workflows. Those repositories stay private.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="hack-h">
+    <div class="wrap">
+      <div class="band">
+        <div class="band-num" aria-hidden="true">19</div>
+        <div class="band-copy">
+          <h2 id="hack-h">Nineteen hackathon projects since August 2025</h2>
+          <p>The portfolio lists each event with its submission, code, and demo video, newest first.</p>
+        </div>
+        <a class="btn btn-primary" href="https://mso-docs.github.io/mac-portfolio/hackathons/">Browse the hackathons</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people" aria-labelledby="people-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">People</p>
+        <h2 id="people-h">The team</h2>
+      </div>
+      <div class="grid g2 people">
+        <article class="card person">
+          <h3>Mackenzie O'Brien</h3>
+          <p>Leads the lab.</p>
+          <ul class="links">
+            <li><a href="https://mso-docs.github.io/mac-portfolio/">Portfolio</a></li>
+            <li><a href="https://github.com/mso-docs">GitHub</a></li>
+            <li><a href="https://huggingface.co/mackenzietechdocs">Hugging Face</a></li>
+            <li><a href="https://www.linkedin.com/in/mackenzieoc">LinkedIn</a></li>
+          </ul>
+        </article>
+        <article class="card person">
+          <h3>Ruben Arevalo</h3>
+          <p>Collaborates on tools work, including HealixPath.</p>
+          <ul class="links">
+            <li><a href="https://github.com/DevRubenArevalo">GitHub</a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <img src="assets/img/beaker-orb-mark.svg" width="32" height="32" alt="">
+      <span>Mac Labs <b>AI</b></span>
+    </a>
+    <ul class="foot-links">
+      <li><a href="https://mso-docs.github.io/mac-portfolio/">Portfolio</a></li>
+      <li><a href="https://github.com/Mac-Labs-AI">GitHub</a></li>
+      <li><a href="https://huggingface.co/mackenzietechdocs">Hugging Face</a></li>
+      <li><a href="https://www.linkedin.com/in/mackenzieoc">LinkedIn</a></li>
+    </ul>
+    <p class="fine">Plain HTML and CSS. No analytics, no cookies, no scripts. Fonts are self-hosted (<a href="assets/fonts/OFL.txt">SIL OFL 1.1</a>).</p>
+  </div>
+</footer>
+</body>
+</html>
