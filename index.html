@@ -38,7 +38,7 @@
       <ul>
         <li><a href="#research">Research</a></li>
         <li><a href="#tools">Tools</a></li>
-        <li><a href="#people">People</a></li>
+        <li><a href="#about">About</a></li>
       </ul>
     </nav>
     <a class="btn btn-ghost btn-sm" href="https://mso-docs.github.io/mac-portfolio/">Portfolio <span aria-hidden="true">↗</span></a>
@@ -187,16 +187,27 @@
     </div>
   </section>
 
-  <section class="section" id="people" aria-labelledby="people-h">
+  <!-- Headshots: drop a square photo at assets/team/mackenzie.jpg or assets/team/ruben.jpg (at least 256px).
+       A missing file leaves the monogram visible; no other code change is required. -->
+  <section class="section" id="about" aria-labelledby="about-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">People</p>
-        <h2 id="people-h">The team</h2>
+        <p class="eyebrow">About</p>
+        <h2 id="about-h">The founders</h2>
       </div>
       <div class="grid g2 people">
         <article class="card person">
-          <h3>Mackenzie Arevalo</h3>
-          <p>Leads the lab.</p>
+          <header class="person-head">
+            <div class="headshot" role="img" aria-label="Mackenzie Arevalo">
+              <span class="monogram" aria-hidden="true">MA</span>
+              <span class="photo" style="background-image: url('assets/team/mackenzie.jpg')"></span>
+            </div>
+            <div class="person-id">
+              <p class="tag">Founder</p>
+              <h3>Mackenzie Arevalo</h3>
+            </div>
+          </header>
+          <p>Mackenzie Arevalo is the founder of Mac Labs AI. She works in AI engineering and research, and is now focusing that work on AI safety: how language models represent, suppress, and act on knowledge, and on tools that make documentation answerable. She leads the lab's public research and the collaborations that grow out of it.</p>
           <ul class="links">
             <li><a href="https://mso-docs.github.io/mac-portfolio/">Portfolio</a></li>
             <li><a href="https://github.com/mso-docs">GitHub</a></li>
@@ -205,10 +216,20 @@
           </ul>
         </article>
         <article class="card person">
-          <h3>Ruben Arevalo</h3>
-          <p>Collaborates on tools work, including HealixPath.</p>
+          <header class="person-head">
+            <div class="headshot" role="img" aria-label="Ruben Arevalo">
+              <span class="monogram" aria-hidden="true">RA</span>
+              <span class="photo" style="background-image: url('assets/team/ruben.jpg')"></span>
+            </div>
+            <div class="person-id">
+              <p class="tag">Cofounder</p>
+              <h3>Ruben Arevalo</h3>
+            </div>
+          </header>
+          <p>Ruben Arevalo is the cofounder of Mac Labs AI. A software engineering veteran of more than twenty-five years, he works as a hybrid of a forward-deployed engineer and an agentic engineer: close to the problem, and close to the agents that help solve it. He has built retrieval-augmented generation (RAG), Model Context Protocol (MCP), and other tooling projects, including public collaborations with Mackenzie such as HealixPath, Paper Scout, and Swarm Fidelity. He has also built a proprietary agent harness and an expert system.</p>
           <ul class="links">
             <li><a href="https://github.com/DevRubenArevalo">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/ruben-arevalo/">LinkedIn</a></li>
           </ul>
         </article>
       </div>
